@@ -1,0 +1,52 @@
+plasmid,product,location,bp,aa,translation_ok
+pASSO11,streptomycin/spectinomycin resistance protein,[891:1683](-),792,263,True
+pASSO11,green fluorescent protein GFPmut3b,[3020:3737](+),717,238,True
+pASSO11,LuxR transcriptional regulator,[3946:4699](+),753,250,True
+pASSO12,streptomycin/spectinomycin resistance protein,[891:1683](-),792,263,True
+pASSO12,green fluorescent protein GFPmut3b,[3018:3735](+),717,238,True
+pASSO12,LuxR transcriptional regulator,[3944:4697](+),753,250,True
+pASSO13,streptomycin/spectinomycin resistance protein,[891:1683](-),792,263,True
+pASSO13,green fluorescent protein GFPmut3b,[3017:3734](+),717,238,True
+pASSO13,LuxR transcriptional regulator,[3943:4696](+),753,250,True
+pASSO14,streptomycin/spectinomycin resistance protein,[891:1683](-),792,263,True
+pASSO14,green fluorescent protein GFPmut3b,[3019:3736](+),717,238,True
+pASSO14,LuxR transcriptional regulator,[3945:4698](+),753,250,True
+pASSO15,green fluorescent protein GFPmut3b,[641:1358](+),717,238,True
+pASSO15,LuxR transcriptional regulator,[1567:2320](+),753,250,True
+pASSO15,streptomycin/spectinomycin resistance protein,[3351:4143](-),792,263,True
+pASSO1L1,replication protein RepA,"join{[0:856](-), [4920:5015](-)}",951,316,True
+pASSO1L1,green fluorescent protein GFPmut3b,[1648:2365](+),717,238,True
+pASSO1L1,LuxR transcriptional regulator,[2574:3327](+),753,250,True
+pASSO1L1,streptomycin/spectinomycin resistance protein,[3864:4656](+),792,263,True
+pASSO1L2,replication protein RepA,"join{[0:897](-), [4959:5013](-)}",951,316,True
+pASSO1L2,green fluorescent protein GFPmut3b,[1687:2404](+),717,238,True
+pASSO1L2,LuxR transcriptional regulator,[2613:3366](+),753,250,True
+pASSO1L2,streptomycin/spectinomycin resistance protein,[3903:4695](+),792,263,True
+pASSO1L3,streptomycin/spectinomycin resistance protein,"join{[4689:5012](+), [0:469](+)}",792,263,True
+pASSO1L3,replication protein RepA,[733:1684](-),951,316,True
+pASSO1L3,green fluorescent protein GFPmut3b,[2473:3190](+),717,238,True
+pASSO1L3,LuxR transcriptional regulator,[3399:4152](+),753,250,True
+pASSO1L4,streptomycin/spectinomycin resistance protein,[397:1189](+),792,263,True
+pASSO1L4,replication protein RepA,[1453:2404](-),951,316,True
+pASSO1L4,green fluorescent protein GFPmut3b,[3195:3912](+),717,238,True
+pASSO1L4,LuxR transcriptional regulator,[4121:4874](+),753,250,True
+pASSO1L5,streptomycin/spectinomycin resistance protein,[397:1189](+),792,263,True
+pASSO1L5,replication protein RepA,[1453:2404](-),951,316,True
+pASSO1L5,green fluorescent protein GFPmut3b,[3193:3910](+),717,238,True
+pASSO1L5,LuxR transcriptional regulator,[4119:4872](+),753,250,True
+pNBCRho1_R3R3gfp,FdeR transcriptional regulator,[130:1060](+),930,309,True
+pNBCRho1_R3R3gfp,green fluorescent protein GFPmut3b,[1448:2165](+),717,238,True
+pNBCRho1_R3R3gfp,chloramphenicol acetyltransferase,[2574:3234](+),660,219,True
+pNBCRho1_R3R3gfp,pRO1600 replication protein Rep,[4226:5069](-),843,280,True
+pNBCRho1_R3R4gfp,pRO1600 replication protein Rep,[400:1243](-),843,280,True
+pNBCRho1_R3R4gfp,FdeR transcriptional regulator,[1894:2824](+),930,309,True
+pNBCRho1_R3R4gfp,green fluorescent protein GFPmut3b,[3214:3931](+),717,238,True
+pNBCRho1_R3R4gfp,chloramphenicol acetyltransferase,[4340:5000](+),660,219,True
+pNBCRho1_R4R3gfp,FdeR transcriptional regulator,[132:1062](+),930,309,True
+pNBCRho1_R4R3gfp,green fluorescent protein GFPmut3b,[1450:2167](+),717,238,True
+pNBCRho1_R4R3gfp,chloramphenicol acetyltransferase,[2576:3236](+),660,219,True
+pNBCRho1_R4R3gfp,pRO1600 replication protein Rep,[4228:5071](-),843,280,True
+pNBCRho1_R4R4gfp,pRO1600 replication protein Rep,[285:1128](-),843,280,True
+pNBCRho1_R4R4gfp,FdeR transcriptional regulator,[1781:2711](+),930,309,True
+pNBCRho1_R4R4gfp,green fluorescent protein GFPmut3b,[3101:3818](+),717,238,True
+pNBCRho1_R4R4gfp,chloramphenicol acetyltransferase,[4227:4887](+),660,219,True

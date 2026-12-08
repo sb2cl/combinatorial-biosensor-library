@@ -1,0 +1,35 @@
+plasmid,location,old_note,new_note
+pASSO11,[67:792](-),pUC-ori,pUC-ori; exact sequence match to prior pGreen library
+pASSO11,[891:1683](-),SpmR resistance CDS,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO11,[2321:2874](+),pSa,pSa; exact sequence match to prior pGreen library
+pASSO12,[67:792](-),pUC-ori,pUC-ori; exact sequence match to prior pGreen library
+pASSO12,[891:1683](-),SpmR resistance CDS,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO12,[2321:2874](+),pSa,pSa; exact sequence match to prior pGreen library
+pASSO13,[67:792](-),pUC-ori,pUC-ori; exact sequence match to prior pGreen library
+pASSO13,[891:1683](-),SpmR resistance CDS,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO13,[2321:2874](+),pSa,pSa; exact sequence match to prior pGreen library
+pASSO14,[67:792](-),pUC-ori,pUC-ori; exact sequence match to prior pGreen library
+pASSO14,[891:1683](-),SpmR resistance CDS,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO14,[2321:2874](+),pSa,pSa; exact sequence match to prior pGreen library
+pASSO15,"join{[4781:4836](+), [0:498](+)}",pSa,pSa; exact sequence match to prior pGreen library
+pASSO15,[2527:3252](-),pUC-ori,pUC-ori; exact sequence match to prior pGreen library
+pASSO15,[3351:4143](-),SpmR resistance CDS,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L1,"join{[0:856](-), [4920:5015](-)}",pSC101 RepA (candidate annotation); Original label: origin pSC101; assignment inferred from complete ORF and prior library context.,RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L1,[859:1365](+),pSC101 origin (original label: ori),pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L1,[3864:4656](+),Sm/Sp resistance CDS; Product name provisional; verify against reference.,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L2,"join{[0:897](-), [4959:5013](-)}",pSC101 RepA (candidate annotation); Original label: origin pSC101; assignment inferred from complete ORF and prior library context.,RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L2,[900:1406](+),pSC101 origin (original label: ori),pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L2,[3903:4695](+),Sm/Sp resistance CDS; Product name provisional; verify against reference.,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L3,"join{[4689:5012](+), [0:469](+)}",Sm/Sp resistance CDS; Product name provisional; verify against reference.,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L3,[733:1684](-),pSC101 RepA (candidate annotation); Original label: origin pSC101; assignment inferred from complete ORF and prior library context.,RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L3,[1687:2193](+),pSC101 origin (original label: ori),pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L4,[397:1189](+),Sm/Sp resistance CDS; Product name provisional; verify against reference.,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L4,[1453:2404](-),pSC101 RepA (candidate annotation); Original label: origin pSC101; assignment inferred from complete ORF and prior library context.,RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L4,[2407:2913](+),pSC101 origin (original label: ori),pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L5,[397:1189](+),Sm/Sp resistance CDS; Product name provisional; verify against reference.,Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+pASSO1L5,[1453:2404](-),pSC101 RepA (candidate annotation); Original label: origin pSC101; assignment inferred from complete ORF and prior library context.,RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+pASSO1L5,[2407:2913](+),pSC101 origin (original label: ori),pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+pNBCRho1_R3R3gfp,[1158:1425](+),FdeO/FdeOp regulatory region (267 bp; precise promoter/operator boundaries not verified),FdeO/FdeOp regulatory region; precise promoter and operator boundaries not determined
+pNBCRho1_R3R4gfp,[2922:3189](+),FdeO/FdeOp regulatory region (267 bp; precise promoter/operator boundaries not verified),FdeO/FdeOp regulatory region; precise promoter and operator boundaries not determined
+pNBCRho1_R4R3gfp,[1160:1427](+),FdeO/FdeOp regulatory region (267 bp; precise promoter/operator boundaries not verified),FdeO/FdeOp regulatory region; precise promoter and operator boundaries not determined
+pNBCRho1_R4R4gfp,[2809:3076](+),FdeO/FdeOp regulatory region (267 bp; precise promoter/operator boundaries not verified),FdeO/FdeOp regulatory region; precise promoter and operator boundaries not determined

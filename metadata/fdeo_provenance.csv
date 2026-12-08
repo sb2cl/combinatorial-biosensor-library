@@ -1,0 +1,5 @@
+sequence_id,start_1based,end_1based,length_bp,boundary_evidence,native_system_doi,refactoring_doi
+pNBCRho1_R3R3gfp,1159,1425,267,submitter-defined refactored regulatory part,10.1111/1462-2920.13604,10.1016/j.ifacol.2024.10.002
+pNBCRho1_R3R4gfp,2923,3189,267,submitter-defined refactored regulatory part,10.1111/1462-2920.13604,10.1016/j.ifacol.2024.10.002
+pNBCRho1_R4R3gfp,1161,1427,267,submitter-defined refactored regulatory part,10.1111/1462-2920.13604,10.1016/j.ifacol.2024.10.002
+pNBCRho1_R4R4gfp,2810,3076,267,submitter-defined refactored regulatory part,10.1111/1462-2920.13604,10.1016/j.ifacol.2024.10.002

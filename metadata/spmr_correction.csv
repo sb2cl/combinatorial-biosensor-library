@@ -1,0 +1,6 @@
+plasmid,old_location_0based,new_location_0based,GenBank_location_1based,CDS_bp,protein_aa
+pASSO11,[891:1902](-),[891:1683](-),complement(892..1683),792,263
+pASSO12,[891:1902](-),[891:1683](-),complement(892..1683),792,263
+pASSO13,[891:1902](-),[891:1683](-),complement(892..1683),792,263
+pASSO14,[891:1902](-),[891:1683](-),complement(892..1683),792,263
+pASSO15,[3351:4362](-),[3351:4143](-),complement(3352..4143),792,263

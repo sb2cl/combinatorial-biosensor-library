@@ -1,0 +1,946 @@
+>Feature pASSO11
+18	42	repeat_region
+			note	RB
+792	68	rep_origin
+			note	pUC-ori; exact sequence match to prior pGreen library
+1683	892	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+2036	1903	regulatory
+			note	SpmR promoter
+			regulatory_class	promoter
+2322	2874	rep_origin
+			note	pSa; exact sequence match to prior pGreen library
+2891	2914	repeat_region
+			note	LB
+2934	2939	misc_feature
+			note	scar
+2940	2959	misc_feature
+			note	LuxR/HSL
+2940	2994	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+2959	2964	misc_feature
+			note	-35
+2981	2986	misc_feature
+			note	-10
+2992	2992	misc_feature
+			note	start
+2999	3013	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3014	3019	misc_feature
+			note	BBa_scar
+3021	3737	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3745	3873	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3886	3920	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+3925	3939	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3940	3945	misc_feature
+			note	BBa_scar
+3947	4699	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+3947	3948	misc_feature
+			note	prefix
+4120	4120	misc_feature
+			note	T
+4438	4438	misc_feature
+			note	A
+4707	4835	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pASSO12
+18	42	repeat_region
+			note	RB
+792	68	rep_origin
+			note	pUC-ori; exact sequence match to prior pGreen library
+1683	892	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+2036	1903	regulatory
+			note	SpmR promoter
+			regulatory_class	promoter
+2322	2874	rep_origin
+			note	pSa; exact sequence match to prior pGreen library
+2891	2914	repeat_region
+			note	LB
+2934	2939	misc_feature
+			note	scar
+2940	2959	misc_feature
+			note	LuxR/HSL
+2940	2994	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+2959	2964	misc_feature
+			note	-35
+2981	2986	misc_feature
+			note	-10
+2992	2992	misc_feature
+			note	start
+2999	3011	regulatory
+			note	BBa_B0032
+			regulatory_class	ribosome_binding_site
+3012	3017	misc_feature
+			note	BBa_scar
+3019	3735	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3743	3871	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3884	3918	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+3923	3937	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3938	3943	misc_feature
+			note	BBa_scar
+3945	4697	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+3945	3946	misc_feature
+			note	prefix
+4118	4118	misc_feature
+			note	T
+4436	4436	misc_feature
+			note	A
+4705	4833	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pASSO13
+18	42	repeat_region
+			note	RB
+792	68	rep_origin
+			note	pUC-ori; exact sequence match to prior pGreen library
+1683	892	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+2036	1903	regulatory
+			note	SpmR promoter
+			regulatory_class	promoter
+2322	2874	rep_origin
+			note	pSa; exact sequence match to prior pGreen library
+2891	2914	repeat_region
+			note	LB
+2934	2939	misc_feature
+			note	scar
+2940	2959	misc_feature
+			note	LuxR/HSL
+2940	2994	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+2959	2964	misc_feature
+			note	-35
+2981	2986	misc_feature
+			note	-10
+2992	2992	misc_feature
+			note	start
+2999	3010	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+3011	3016	misc_feature
+			note	BBa_scar
+3018	3734	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3742	3870	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3883	3917	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+3922	3936	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3937	3942	misc_feature
+			note	BBa_scar
+3944	4696	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+3944	3945	misc_feature
+			note	prefix
+4117	4117	misc_feature
+			note	T
+4435	4435	misc_feature
+			note	A
+4704	4832	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pASSO14
+18	42	repeat_region
+			note	RB
+792	68	rep_origin
+			note	pUC-ori; exact sequence match to prior pGreen library
+1683	892	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+2036	1903	regulatory
+			note	SpmR promoter
+			regulatory_class	promoter
+2322	2874	rep_origin
+			note	pSa; exact sequence match to prior pGreen library
+2891	2914	repeat_region
+			note	LB
+2934	2939	misc_feature
+			note	scar
+2940	2959	misc_feature
+			note	LuxR/HSL
+2940	2994	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+2959	2964	misc_feature
+			note	-35
+2981	2986	misc_feature
+			note	-10
+2992	2992	misc_feature
+			note	start
+2999	3012	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+3013	3018	misc_feature
+			note	BB_scar
+3020	3736	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3744	3872	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3885	3919	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+3924	3938	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3939	3944	misc_feature
+			note	BBa_scar
+3946	4698	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+3946	3947	misc_feature
+			note	prefix
+4119	4119	misc_feature
+			note	T
+4437	4437	misc_feature
+			note	A
+4706	4834	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pASSO15
+4782	4836	rep_origin
+1	498
+			note	pSa; exact sequence match to prior pGreen library
+515	538	repeat_region
+			note	LB
+558	563	misc_feature
+			note	scar
+564	583	misc_feature
+			note	LuxR/HSL
+564	618	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+583	588	misc_feature
+			note	-35
+605	610	misc_feature
+			note	-10
+616	616	misc_feature
+			note	start
+623	634	regulatory
+			note	BBa_J61101
+			regulatory_class	ribosome_binding_site
+635	640	misc_feature
+			note	BBa_scar
+642	1358	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+1366	1494	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+1507	1541	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+1546	1560	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+1561	1566	misc_feature
+			note	BBa_scar
+1568	2320	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+1568	1569	misc_feature
+			note	prefix
+1741	1741	misc_feature
+			note	T
+2059	2059	misc_feature
+			note	A
+2328	2456	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+2478	2502	repeat_region
+			note	RB
+3252	2528	rep_origin
+			note	pUC-ori; exact sequence match to prior pGreen library
+4143	3352	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+4496	4363	regulatory
+			note	SpmR promoter
+			regulatory_class	promoter
+>Feature pASSO1L1
+856	1	CDS
+5015	4921
+			product	replication protein RepA
+			codon_start	1
+			transl_table	11
+			note	RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+			gene	repA
+860	1365	rep_origin
+			note	pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+1484	1380	regulatory
+			note	T1 terminator
+			regulatory_class	terminator
+1541	1518	misc_feature
+			note	MCS
+1562	1567	misc_feature
+			note	scar
+1568	1587	misc_feature
+			note	LuxR/HSL
+1568	1622	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+1587	1592	misc_feature
+			note	-35
+1609	1614	misc_feature
+			note	-10
+1620	1620	misc_feature
+			note	start
+1627	1641	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+1642	1647	misc_feature
+			note	BBa_scar
+1649	2365	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+2373	2501	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+2514	2548	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+2553	2567	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+2568	2573	misc_feature
+			note	BBa_scar
+2575	3327	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+2575	2576	misc_feature
+			note	prefix
+2748	2748	misc_feature
+			note	T
+3066	3066	misc_feature
+			note	A
+3335	3463	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3500	3476	misc_feature
+			note	MCS
+3633	3531	regulatory
+			note	T0 terminator
+			regulatory_class	terminator
+3865	4656	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+4889	4685	oriT
+			note	oriT
+>Feature pASSO1L2
+897	1	CDS
+5013	4960
+			product	replication protein RepA
+			codon_start	1
+			transl_table	11
+			note	RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+			gene	repA
+901	1406	rep_origin
+			note	pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+1525	1421	regulatory
+			note	T1 terminator
+			regulatory_class	terminator
+1582	1559	misc_feature
+			note	MCS
+1603	1608	misc_feature
+			note	scar
+1609	1628	misc_feature
+			note	LuxR/HSL
+1609	1663	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+1628	1633	misc_feature
+			note	-35
+1650	1655	misc_feature
+			note	-10
+1661	1661	misc_feature
+			note	start
+1668	1680	regulatory
+			note	BBa_B0032
+			regulatory_class	ribosome_binding_site
+1681	1686	misc_feature
+			note	BBa_scar
+1688	2404	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+2412	2540	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+2553	2587	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+2592	2606	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+2607	2612	misc_feature
+			note	BBa_scar
+2614	3366	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+2614	2615	misc_feature
+			note	prefix
+2787	2787	misc_feature
+			note	T
+3105	3105	misc_feature
+			note	A
+3374	3502	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3539	3515	misc_feature
+			note	MCS
+3672	3570	regulatory
+			note	T0 terminator
+			regulatory_class	terminator
+3904	4695	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+4928	4724	oriT
+			note	oriT
+>Feature pASSO1L3
+4690	5012	CDS
+1	469
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+702	498	oriT
+			note	oriT
+1684	734	CDS
+			product	replication protein RepA
+			codon_start	1
+			transl_table	11
+			note	RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+			gene	repA
+1688	2193	rep_origin
+			note	pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+2312	2208	regulatory
+			note	T1 terminator
+			regulatory_class	terminator
+2369	2346	misc_feature
+			note	MCS
+2390	2395	misc_feature
+			note	scar
+2396	2415	misc_feature
+			note	LuxR/HSL
+2396	2450	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+2415	2420	misc_feature
+			note	-35
+2437	2442	misc_feature
+			note	-10
+2448	2448	misc_feature
+			note	start
+2455	2466	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+2467	2472	misc_feature
+			note	BBa_scar
+2474	3190	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3198	3326	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+3339	3373	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+3378	3392	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+3393	3398	misc_feature
+			note	BBa_scar
+3400	4152	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+3400	3401	misc_feature
+			note	prefix
+3573	3573	misc_feature
+			note	T
+3891	3891	misc_feature
+			note	A
+4160	4288	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+4325	4301	misc_feature
+			note	MCS
+4458	4356	regulatory
+			note	T0 terminator
+			regulatory_class	terminator
+>Feature pASSO1L4
+33	9	misc_feature
+			note	MCS
+166	64	regulatory
+			note	T0 terminator
+			regulatory_class	terminator
+398	1189	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+1422	1218	oriT
+			note	oriT
+2404	1454	CDS
+			product	replication protein RepA
+			codon_start	1
+			transl_table	11
+			note	RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+			gene	repA
+2408	2913	rep_origin
+			note	pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+3032	2928	regulatory
+			note	T1 terminator
+			regulatory_class	terminator
+3089	3066	misc_feature
+			note	MCS
+3110	3115	misc_feature
+			note	scar
+3116	3135	misc_feature
+			note	LuxR/HSL
+3116	3170	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+3135	3140	misc_feature
+			note	-35
+3157	3162	misc_feature
+			note	-10
+3168	3168	misc_feature
+			note	start
+3175	3188	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+3189	3194	misc_feature
+			note	BB_scar
+3196	3912	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3920	4048	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+4061	4095	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+4100	4114	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+4115	4120	misc_feature
+			note	BBa_scar
+4122	4874	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+4122	4123	misc_feature
+			note	prefix
+4295	4295	misc_feature
+			note	T
+4613	4613	misc_feature
+			note	A
+4882	5010	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pASSO1L5
+33	9	misc_feature
+			note	MCS
+166	64	regulatory
+			note	T0 terminator
+			regulatory_class	terminator
+398	1189	CDS
+			product	streptomycin/spectinomycin resistance protein
+			codon_start	1
+			transl_table	11
+			note	Sm/Sp resistance CDS; same translated protein in all ten LuxR plasmids
+1422	1218	oriT
+			note	oriT
+2404	1454	CDS
+			product	replication protein RepA
+			codon_start	1
+			transl_table	11
+			note	RepA CDS; exact sequence match to prior constitutive library; pSEVA471-derived
+			gene	repA
+2408	2913	rep_origin
+			note	pSC101 replication origin; exact sequence match to prior constitutive library; pSEVA471-derived
+3032	2928	regulatory
+			note	T1 terminator
+			regulatory_class	terminator
+3089	3066	misc_feature
+			note	MCS
+3110	3115	misc_feature
+			note	scar
+3116	3135	misc_feature
+			note	LuxR/HSL
+3116	3170	regulatory
+			note	BBa_R0062
+			regulatory_class	promoter
+3135	3140	misc_feature
+			note	-35
+3157	3162	misc_feature
+			note	-10
+3168	3168	misc_feature
+			note	start
+3175	3186	regulatory
+			note	BBa_J61101
+			regulatory_class	ribosome_binding_site
+3187	3192	misc_feature
+			note	BBa_scar
+3194	3910	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3918	4046	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+4059	4093	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+4098	4112	regulatory
+			note	BBa_B0030
+			regulatory_class	ribosome_binding_site
+4113	4118	misc_feature
+			note	BBa_scar
+4120	4872	CDS
+			product	LuxR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	BBa_C0062 LuxR
+			gene	luxR
+4120	4121	misc_feature
+			note	prefix
+4293	4293	misc_feature
+			note	T
+4611	4611	misc_feature
+			note	A
+4880	5008	regulatory
+			note	BBa_B0015
+			regulatory_class	terminator
+>Feature pNBCRho1_R3R3gfp
+73	107	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+112	123	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+124	129	misc_feature
+			note	BBa_scar
+131	1060	CDS
+			product	FdeR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	FdeR
+			gene	fdeR
+1065	1146	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+1159	1425	regulatory
+			note	FdeO/FdeOp refactored regulatory region; part boundaries defined by the submitters based on experimental characterization and prior work (doi:10.1111/1462-2920.13604; doi:10.1016/j.ifacol.2024.10.002)
+			regulatory_class	other
+1430	1441	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+1442	1447	misc_feature
+			note	BBa_scar
+1449	2165	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+2173	2254	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+2326	2428	regulatory
+			note	T0
+			regulatory_class	terminator
+2575	3234	CDS
+			product	chloramphenicol acetyltransferase
+			codon_start	1
+			transl_table	11
+			note	cat
+			gene	cat
+3248	3493	oriT
+			note	oriT
+3585	4173	rep_origin
+			note	ColE1 replication origin; pSEVA341-derived (parental accession JX560334)
+5069	4227	CDS
+			product	pRO1600 replication protein Rep
+			codon_start	1
+			transl_table	11
+			note	rep; pSEVA341-derived; complete CDS retained from supplied sequence
+			gene	rep
+5074	5425	rep_origin
+			note	pRO1600 origin of replication (oriV); pSEVA341-derived (parental accession JX560334)
+5485	5589	regulatory
+			note	T1
+			regulatory_class	terminator
+>Feature pNBCRho1_R3R4gfp
+5351	5592	rep_origin
+1	347
+			note	ColE1 replication origin; pSEVA341-derived (parental accession JX560334)
+1243	401	CDS
+			product	pRO1600 replication protein Rep
+			codon_start	1
+			transl_table	11
+			note	rep; pSEVA341-derived; complete CDS retained from supplied sequence
+			gene	rep
+1248	1599	rep_origin
+			note	pRO1600 origin of replication (oriV); pSEVA341-derived (parental accession JX560334)
+1659	1763	regulatory
+			note	T1
+			regulatory_class	terminator
+1837	1871	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+1876	1887	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+1888	1893	misc_feature
+			note	BBa_scar
+1895	2824	CDS
+			product	FdeR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	FdeR
+			gene	fdeR
+2829	2910	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+2923	3189	regulatory
+			note	FdeO/FdeOp refactored regulatory region; part boundaries defined by the submitters based on experimental characterization and prior work (doi:10.1111/1462-2920.13604; doi:10.1016/j.ifacol.2024.10.002)
+			regulatory_class	other
+3194	3207	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+3208	3213	misc_feature
+			note	BB_scar
+3215	3931	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3939	4020	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+4092	4194	regulatory
+			note	T0
+			regulatory_class	terminator
+4341	5000	CDS
+			product	chloramphenicol acetyltransferase
+			codon_start	1
+			transl_table	11
+			note	cat
+			gene	cat
+5014	5259	oriT
+			note	oriT
+>Feature pNBCRho1_R4R3gfp
+73	107	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+112	125	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+126	131	misc_feature
+			note	BBa_scar
+133	1062	CDS
+			product	FdeR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	FdeR
+			gene	fdeR
+1067	1148	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+1161	1427	regulatory
+			note	FdeO/FdeOp refactored regulatory region; part boundaries defined by the submitters based on experimental characterization and prior work (doi:10.1111/1462-2920.13604; doi:10.1016/j.ifacol.2024.10.002)
+			regulatory_class	other
+1432	1443	regulatory
+			note	BBa_B0034
+			regulatory_class	ribosome_binding_site
+1444	1449	misc_feature
+			note	BBa_scar
+1451	2167	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+2175	2256	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+2328	2430	regulatory
+			note	T0
+			regulatory_class	terminator
+2577	3236	CDS
+			product	chloramphenicol acetyltransferase
+			codon_start	1
+			transl_table	11
+			note	cat
+			gene	cat
+3250	3495	oriT
+			note	oriT
+3587	4175	rep_origin
+			note	ColE1 replication origin; pSEVA341-derived (parental accession JX560334)
+5071	4229	CDS
+			product	pRO1600 replication protein Rep
+			codon_start	1
+			transl_table	11
+			note	rep; pSEVA341-derived; complete CDS retained from supplied sequence
+			gene	rep
+5076	5427	rep_origin
+			note	pRO1600 origin of replication (oriV); pSEVA341-derived (parental accession JX560334)
+5487	5591	regulatory
+			note	T1
+			regulatory_class	terminator
+>Feature pNBCRho1_R4R4gfp
+3939	5594	misc_feature
+1	1685
+			note	rho1 Backcone
+5238	5594	rep_origin
+1	232
+			note	ColE1 replication origin; pSEVA341-derived (parental accession JX560334)
+1128	286	CDS
+			product	pRO1600 replication protein Rep
+			codon_start	1
+			transl_table	11
+			note	rep; pSEVA341-derived; complete CDS retained from supplied sequence
+			gene	rep
+1133	1484	rep_origin
+			note	pRO1600 origin of replication (oriV); pSEVA341-derived (parental accession JX560334)
+1544	1648	regulatory
+			note	T1
+			regulatory_class	terminator
+1722	1756	regulatory
+			note	BBa_J23106
+			regulatory_class	promoter
+1761	1774	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+1775	1780	misc_feature
+			note	BBa_scar
+1782	2711	CDS
+			product	FdeR transcriptional regulator
+			codon_start	1
+			transl_table	11
+			note	FdeR
+			gene	fdeR
+2716	2797	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+2810	3076	regulatory
+			note	FdeO/FdeOp refactored regulatory region; part boundaries defined by the submitters based on experimental characterization and prior work (doi:10.1111/1462-2920.13604; doi:10.1016/j.ifacol.2024.10.002)
+			regulatory_class	other
+3081	3094	regulatory
+			note	BBa_J61100
+			regulatory_class	ribosome_binding_site
+3095	3100	misc_feature
+			note	BB_scar
+3102	3818	CDS
+			product	green fluorescent protein GFPmut3b
+			codon_start	1
+			transl_table	11
+			note	BBa_E0040 GFPmut3b
+3826	3907	regulatory
+			note	rnpB_T1 (Term2)
+			regulatory_class	terminator
+3979	4081	regulatory
+			note	T0
+			regulatory_class	terminator
+4228	4887	CDS
+			product	chloramphenicol acetyltransferase
+			codon_start	1
+			transl_table	11
+			note	cat
+			gene	cat
+4901	5146	oriT
+			note	oriT

@@ -1,0 +1,20 @@
+V5 local validation (historical)
+Plasmids: 14
+Total nucleotides: 71620
+Exact sequence match to original uploads: 14/14
+Complete CDS translations: 51/51
+Sm/Sp translations identical: 10/10
+Backbone element comparisons: 20/20
+Feature table reconstructed from all records; interval order, strand, sequence and qualifiers verified: 319 features
+Counts: {'repeat_region': 10, 'rep_origin': 23, 'CDS': 51, 'regulatory': 107, 'misc_feature': 119, 'oriT': 9}
+SBOL RDF graph roundtrip, complete plasmid sequence and feature coordinate parity, template-variable and constraint references checked.
+Formal pySBOL3 and NCBI validation NOT performed.
+
+V6 delta validation: all 14 sequences and all feature coordinates/types unchanged; four FdeO/FdeOp notes updated consistently in GenBank and feature table. SBOL RDF/XML parsed and triple count unchanged. Formal validation not performed.
+
+V7 local validator: PASS, 14 plasmids, 71620 nt, 51 CDS, 319 features, 4807 SBOL RDF triples. Confirmed E. coli 10G host and definitive sequences; added strain and media metadata. Formal SBOL3 and NCBI validation pending.
+
+V8: metadata-only update; all GenBank, SBOL and NCBI submission files are byte-identical to V7.
+PASS local checks: 14 plasmids; 71620 nt; 51 CDS; 319 features; 4807 SBOL RDF triples.
+Formal NCBI/pySBOL3 validation is separate.
+Formal pySBOL3 and NCBI portal validation remain pending.

@@ -1,0 +1,50 @@
+{
+  "confirmation_date": "2026-12-08",
+  "lab_host": "Escherichia coli 10G",
+  "sequencing_technology": "Sanger",
+  "sequencing_scope": "assembled regions, prior to use; known backbone sequences",
+  "sequence_status": "definitive sequences confirmed by submitter",
+  "repository": "https://github.com/sb2cl/combinatorial-biosensor-library",
+  "whole_plasmid_sequencing_claimed": false,
+  "host_commercial_name": "E. cloni 10G",
+  "host_manufacturer": "Lucigen",
+  "host_supplier": "Sigma-Aldrich",
+  "host_catalog_number_as_reported": "LUC60107-1",
+  "manufacturer_catalog_number": "60107-1",
+  "host_product_reference": "https://www.sigmaaldrich.com/ES/es/product/sigma/lgc601071",
+  "host_genotype": "F- mcrA Δ(mrr-hsdRMS-mcrBC) endA1 recA1 Φ80dlacZΔM15 ΔlacX74 araD139 Δ(ara,leu)7697 galU galK rpsL (StrR) nupG λ- tonA",
+  "culture_media": {
+    "LB": {
+      "tryptone_g_L": 10,
+      "yeast_extract_g_L": 5,
+      "NaCl_g_L": 10,
+      "sterilization": "autoclaving"
+    },
+    "supplemented_M9": {
+      "M9_salts_final_x": 1,
+      "glucose_mM": 22.2,
+      "casamino_acids_g_L": 2,
+      "MgSO4_mM": 2,
+      "CaCl2_mM": 0.1,
+      "sterilization": "M9 salts and casamino acids autoclaved; glucose, MgSO4 and CaCl2 stocks separately filter-sterilized (0.22 µm) and added after cooling",
+      "M9_salts_g_L": 10.5,
+      "M9_salts_product": "M9 Broth, NutriSelect Basic, Sigma-Aldrich, 63011",
+      "casamino_acids_product": "Casamino Acids, OmniPur Grade, Millipore, 2240-OP"
+    }
+  },
+  "antibiotic_selection_conditions": {
+    "FdeR": {
+      "antibiotic": "chloramphenicol",
+      "stock_mg_mL": 35,
+      "stock_dilution_factor": 1000,
+      "final_ug_mL": 35
+    },
+    "LuxR": {
+      "antibiotic": "spectinomycin",
+      "stock_mg_mL": 50,
+      "stock_dilution_factor": 1000,
+      "final_ug_mL": 50
+    }
+  },
+  "M9_salts_formulation_or_catalog": "Sigma-Aldrich 63011, 1x"
+}

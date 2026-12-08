@@ -1,0 +1,9 @@
+plasmid,feature,reference_map_coordinates,construct_coordinates,bp,identity,reference_map_url
+pNBCRho1_R3R3gfp,ColE1 replication origin,1410..1998,3585..4173,589,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R3R3gfp,pRO1600 origin of replication (oriV),2899..3250,5074..5425,352,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R3R4gfp,ColE1 replication origin,1410..1998,"join(5351..5592,1..347)",589,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R3R4gfp,pRO1600 origin of replication (oriV),2899..3250,1248..1599,352,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R4R3gfp,ColE1 replication origin,1410..1998,3587..4175,589,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R4R3gfp,pRO1600 origin of replication (oriV),2899..3250,5076..5427,352,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R4R4gfp,ColE1 replication origin,1410..1998,"join(5238..5594,1..232)",589,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb
+pNBCRho1_R4R4gfp,pRO1600 origin of replication (oriV),2899..3250,1133..1484,352,100%,https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb

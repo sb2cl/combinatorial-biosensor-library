@@ -1,0 +1,21 @@
+plasmid,element,bp,reference,reference_label,identity_percent,orientation,location
+pASSO11,pUC-ori,725,pIAKA1_11_L30_13.gb,pUC-ori,100,opposite annotated orientation; original strand retained,[67:792](-)
+pASSO11,pSa,553,pIAKA1_11_L30_13.gb,pSa,100,same annotated orientation,[2321:2874](+)
+pASSO12,pUC-ori,725,pIAKA1_11_L30_13.gb,pUC-ori,100,opposite annotated orientation; original strand retained,[67:792](-)
+pASSO12,pSa,553,pIAKA1_11_L30_13.gb,pSa,100,same annotated orientation,[2321:2874](+)
+pASSO13,pUC-ori,725,pIAKA1_11_L30_13.gb,pUC-ori,100,opposite annotated orientation; original strand retained,[67:792](-)
+pASSO13,pSa,553,pIAKA1_11_L30_13.gb,pSa,100,same annotated orientation,[2321:2874](+)
+pASSO14,pUC-ori,725,pIAKA1_11_L30_13.gb,pUC-ori,100,opposite annotated orientation; original strand retained,[67:792](-)
+pASSO14,pSa,553,pIAKA1_11_L30_13.gb,pSa,100,same annotated orientation,[2321:2874](+)
+pASSO15,pSa,553,pIAKA1_11_L30_13.gb,pSa,100,same annotated orientation,"join{[4781:4836](+), [0:498](+)}"
+pASSO15,pUC-ori,725,pIAKA1_11_L30_13.gb,pUC-ori,100,opposite annotated orientation; original strand retained,[2527:3252](-)
+pASSO1L1,RepA CDS,951,pIAKA1s271_41_L30_05.gb,origin pSC101,100,same annotated orientation,"join{[0:856](-), [4920:5015](-)}"
+pASSO1L1,pSC101 replication origin,506,pIAKA1s271_41_L30_05.gb,ori,100,same annotated orientation,[859:1365](+)
+pASSO1L2,RepA CDS,951,pIAKA1s271_41_L30_05.gb,origin pSC101,100,same annotated orientation,"join{[0:897](-), [4959:5013](-)}"
+pASSO1L2,pSC101 replication origin,506,pIAKA1s271_41_L30_05.gb,ori,100,same annotated orientation,[900:1406](+)
+pASSO1L3,RepA CDS,951,pIAKA1s271_41_L30_05.gb,origin pSC101,100,same annotated orientation,[733:1684](-)
+pASSO1L3,pSC101 replication origin,506,pIAKA1s271_41_L30_05.gb,ori,100,same annotated orientation,[1687:2193](+)
+pASSO1L4,RepA CDS,951,pIAKA1s271_41_L30_05.gb,origin pSC101,100,same annotated orientation,[1453:2404](-)
+pASSO1L4,pSC101 replication origin,506,pIAKA1s271_41_L30_05.gb,ori,100,same annotated orientation,[2407:2913](+)
+pASSO1L5,RepA CDS,951,pIAKA1s271_41_L30_05.gb,origin pSC101,100,same annotated orientation,[1453:2404](-)
+pASSO1L5,pSC101 replication origin,506,pIAKA1s271_41_L30_05.gb,ori,100,same annotated orientation,[2407:2913](+)

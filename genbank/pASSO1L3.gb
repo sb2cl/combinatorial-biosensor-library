@@ -1,0 +1,200 @@
+LOCUS       pASSO1L3                5012 bp    DNA     circular SYN 31-MAY-2023
+DEFINITION  pASSO1L3 expression vector, complete sequence.
+ACCESSION   
+VERSION     
+KEYWORDS    .
+SOURCE      synthetic construct
+  ORGANISM  synthetic construct
+            other sequences; artificial sequences.
+COMMENT     Parental backbone: pSEVA471.
+FEATURES             Location/Qualifiers
+     source          1..5012
+                     /organism="synthetic construct"
+                     /mol_type="other DNA"
+                     /clone="pASSO1L3"
+                     /db_xref="taxon:32630"
+                     /lab_host="Escherichia coli 10G"
+     CDS             join(4690..5012,1..469)
+                     /product="streptomycin/spectinomycin resistance protein"
+                     /codon_start=1
+                     /transl_table=11
+                     /translation="MREAVIAEVSTQLSEVVGVIERHLEPTLLAVHLYGSAVDGGLKPH
+                     SDIDLLVTVTVRLDETTRRALINDLLETSASPGESEILRAVEVTIVVHDDIIPWRYPAK
+                     RELQFGEWQRNDILAGIFEPATIDIDLAILLTKAREHSVALVGPAAEELFDPVPEQDLF
+                     EALNETLTLWNSPPDWAGDERNVVLTLSRIWYSAVTGKIAPKDVAADWAMERLPAQYQP
+                     VILEARQAYLGQEEDRLASRADQLEEFVHYVKGEITKVVGK"
+                     /note="Sm/Sp resistance CDS; same translated protein in all
+                     ten LuxR plasmids"
+     oriT            complement(498..702)
+                     /note="oriT"
+     CDS             complement(734..1684)
+                     /product="replication protein RepA"
+                     /codon_start=1
+                     /transl_table=11
+                     /translation="MSELVVFKANELAISRYDLTEHETKLILCCVALLNPTIENPTRKE
+                     RTVSFTYNQYAQMMNISRENAYGVLAKATRELMTRTVEIRNPLVKGFEIFQWTNYAKFS
+                     SEKLELVFSEEILPYLFQLKKFIKYNLEHVKSFENKYSMRIYEWLLKELTQKKTHKANI
+                     EISLDEFKFMLMLENNYHEFKRLNQWVLKPISKDLNTYSNMKLVVDKRGRPTDTLIFQV
+                     ELDRQMDLVTELENNQIKMNGDKIPTTITSDSYLHNGLRKTLHDALTAKIQLTSFEAKF
+                     LSDMQSKYDLNGSFSWLTQKQRTTLENILAKYGRI"
+                     /note="RepA CDS; exact sequence match to prior constitutive
+                     library; pSEVA471-derived"
+                     /gene="repA"
+     rep_origin      1688..2193
+                     /note="pSC101 replication origin; exact sequence match to
+                     prior constitutive library; pSEVA471-derived"
+     regulatory      complement(2208..2312)
+                     /note="T1 terminator"
+                     /regulatory_class="terminator"
+     misc_feature    complement(2346..2369)
+                     /note="MCS"
+     misc_feature    2390..2395
+                     /note="scar"
+     misc_feature    2396..2415
+                     /note="LuxR/HSL"
+     regulatory      2396..2450
+                     /note="BBa_R0062"
+                     /regulatory_class="promoter"
+     misc_feature    2415..2420
+                     /note="-35"
+     misc_feature    2437..2442
+                     /note="-10"
+     misc_feature    2448
+                     /note="start"
+     regulatory      2455..2466
+                     /note="BBa_B0034"
+                     /regulatory_class="ribosome_binding_site"
+     misc_feature    2467..2472
+                     /note="BBa_scar"
+     CDS             2474..3190
+                     /product="green fluorescent protein GFPmut3b"
+                     /codon_start=1
+                     /transl_table=11
+                     /translation="MRKGEELFTGVVPILVELDGDVNGHKFSVSGEGEGDATYGKLTLK
+                     FICTTGKLPVPWPTLVTTFGYGVQCFARYPDHMKQHDFFKSAMPEGYVQERTIFFKDDG
+                     NYKTRAEVKFEGDTLVNRIELKGIDFKEDGNILGHKLEYNYNSHNVYIMADKQKNGIKV
+                     NFKIRHNIEDGSVQLADHYQQNTPIGDGPVLLPDNHYLSTQSALSKDPNEKRDHMVLLE
+                     FVTAAGITHGMDELYK"
+                     /note="BBa_E0040 GFPmut3b"
+     regulatory      3198..3326
+                     /note="BBa_B0015"
+                     /regulatory_class="terminator"
+     regulatory      3339..3373
+                     /note="BBa_J23106"
+                     /regulatory_class="promoter"
+     regulatory      3378..3392
+                     /note="BBa_B0030"
+                     /regulatory_class="ribosome_binding_site"
+     misc_feature    3393..3398
+                     /note="BBa_scar"
+     CDS             3400..4152
+                     /product="LuxR transcriptional regulator"
+                     /codon_start=1
+                     /transl_table=11
+                     /translation="MKNINADDTYRIINKIKACRSNNDINQCLSDMTKMVHCEYYLLAI
+                     IYPHSMVKSDISILDNYPKKWRQYYDDANLIKYDPIVDYSNSNHSPINWNIFENNAVNK
+                     KSPNVIKEAKTSGLITGFSFPIHTANNGFGMLSFAHSEKDNYIDSLFLHACMNIPLIVP
+                     SLVDNYRKINIANNKSNNDLTKREKECLAWACEGKSSWDISKILGCSERTVTFHLTNAQ
+                     MKLNTTNRCQSISKAILTGAIDCPYFKN"
+                     /note="BBa_C0062 LuxR"
+                     /gene="luxR"
+     misc_feature    3400..3401
+                     /note="prefix"
+     misc_feature    3573
+                     /note="T"
+     misc_feature    3891
+                     /note="A"
+     regulatory      4160..4288
+                     /note="BBa_B0015"
+                     /regulatory_class="terminator"
+     misc_feature    complement(4301..4325)
+                     /note="MCS"
+     regulatory      complement(4356..4458)
+                     /note="T0 terminator"
+                     /regulatory_class="terminator"
+ORIGIN
+        1 atttggagaa tggcagcgca atgacattct tgcaggtatc ttcgagccag ccacgatcga
+       61 cattgatctg gctatcttgc tgacaaaagc aagagaacat agcgttgcct tggtaggtcc
+      121 agcggcggag gaactctttg atccggttcc tgaacaggat ctatttgagg cgctaaatga
+      181 aaccttaacg ctatggaact cgccgcccga ctgggctggc gatgagcgaa atgtagtgct
+      241 tacgttgtcc cgcatttggt acagcgcagt aaccggcaaa atcgcgccga aggatgtcgc
+      301 tgccgactgg gcaatggagc gcctgccggc ccagtatcag cccgtcatac ttgaagctag
+      361 acaggcttat cttggacaag aagaagatcg cttggcctcg cgcgcagatc agttggaaga
+      421 atttgtccac tacgtgaaag gcgagatcac caaggtagtc ggcaaataag acaattgtcc
+      481 ttttccgctg cataaccctg cttcggggtc attatagcga ttttttcggt atatccatcc
+      541 tttttcgcac gatatacagg attttgccaa agggttcgtg tagactttcc ttggtgtatc
+      601 caacggcgtc agccgggcag gataggtgaa gtaggcccac ccgcgagcgg gtgttccttc
+      661 ttcactgtcc cttattcgca cctggcggtg ctcaacggga atcctgctct gcgaggctgg
+      721 ccgtaggccg gcctcagatc cttccgtatt tagccagtat gttctctagt gtggttcgtt
+      781 gtttttgcgt gagccatgag aacgaaccat tgagatcata cttactttgc atgtcactca
+      841 aaaattttgc ctcaaaactg gtgagctgaa tttttgcagt taaagcatcg tgtagtgttt
+      901 ttcttagtcc gttatgtagg taggaatctg atgtaatggt tgttggtatt ttgtcaccat
+      961 tcatttttat ctggttgttc tcaagttcgg ttacgagatc catttgtcta tctagttcaa
+     1021 cttggaaaat caacgtatca gtcgggcggc ctcgcttatc aaccaccaat ttcatattgc
+     1081 tgtaagtgtt taaatcttta cttattggtt tcaaaaccca ttggttaagc cttttaaact
+     1141 catggtagtt attttcaagc attaacatga acttaaattc atcaaggcta atctctatat
+     1201 ttgccttgtg agttttcttt tgtgttagtt cttttaataa ccactcataa atcctcatag
+     1261 agtatttgtt ttcaaaagac ttaacatgtt ccagattata ttttatgaat ttttttaact
+     1321 ggaaaagata aggcaatatc tcttcactaa aaactaattc taatttttcg cttgagaact
+     1381 tggcatagtt tgtccactgg aaaatctcaa agcctttaac caaaggattc ctgatttcca
+     1441 cagttctcgt catcagctct ctggttgctt tagctaatac accataagca ttttccctac
+     1501 tgatgttcat catctgagcg tattggttat aagtgaacga taccgtccgt tctttccttg
+     1561 tagggttttc aatcgtgggg ttgagtagtg ccacacagca taaaattagc ttggtttcat
+     1621 gctccgttaa gtcatagcga ctaatcgcta gttcatttgc tttgaaaaca actaattcag
+     1681 acatacatct caattggtct aggtgatttt aatcactata ccaattgaga tgggctagtc
+     1741 aatgataatt acatgtcctt ttcctttgag ttgtgggtat ctgtaaattc tgctagacct
+     1801 ttgctggaaa acttgtaaat tctgctagac cctctgtaaa ttccgctaga cctttgtgtg
+     1861 ttttttttgt ttatattcaa gtggttataa tttatagaat aaagaaagaa taaaaaaaga
+     1921 taaaaagaat agatcccagc cctgtgtata actcactact ttagtcagtt ccgcagtatt
+     1981 acaaaaggat gtcgcaaacg ctgtttgctc ctctacaaaa cagaccttaa aaccctaaag
+     2041 gcttaagtag caccctcgca agctcgggca aatcgctgaa tattcctttt gtctccgacc
+     2101 atcaggcacc tgagtcgctg tctttttcgt gacattcagt tcgctgcgct cacggctctg
+     2161 gcagtgaatg ggggtaaatg gcactacagg cgcggcgcgc ccagctgtct agggcggcgg
+     2221 atttgtccta ctcaggagag cgttcaccga caaacaacag ataaaacgaa aggcccagtc
+     2281 tttcgactga gcctttcgtt ttatttgatg cctttaatta aagcggataa caatttcaca
+     2341 caggaggccg cctaggccgc ggccgcgcga attcggtctc agtcaggagt actagacctg
+     2401 taggatcgta caggtttacg caagaaaatg gtttgttata gtcgaataaa tactaaagag
+     2461 gagaaatact agaatgcgta aaggagaaga acttttcact ggagttgtcc caattcttgt
+     2521 tgaattagat ggtgatgtta atgggcacaa attttctgtc agtggagagg gtgaaggtga
+     2581 tgcaacatac ggaaaactta cccttaaatt tatttgcact actggaaaac tacctgttcc
+     2641 atggccaaca cttgtcacta ctttcggtta tggtgttcaa tgctttgcga gatacccaga
+     2701 tcatatgaaa cagcatgact ttttcaagag tgccatgccc gaaggttatg tacaggaaag
+     2761 aactatattt ttcaaagatg acgggaacta caagacacgt gctgaagtca agtttgaagg
+     2821 tgataccctt gttaatagaa tcgagttaaa aggtattgat tttaaagaag atggaaacat
+     2881 tcttggacac aaattggaat acaactataa ctcacacaat gtatacatca tggcagacaa
+     2941 acaaaagaat ggaatcaaag ttaacttcaa aattagacac aacattgaag atggaagcgt
+     3001 tcaactagca gaccattatc aacaaaatac tccaattggc gatggccctg tccttttacc
+     3061 agacaaccat tacctgtcca cacaatctgc cctttcgaaa gatcccaacg aaaagagaga
+     3121 tcacatggtc cttcttgagt ttgtaacagc tgctgggatt acacatggca tggatgaact
+     3181 atacaaataa taagcttcca ggcatcaaat aaaacgaaag gctcagtcga aagactgggc
+     3241 ctttcgtttt atctgttgtt tgtcggtgaa cgctctctac tagagtcaca ctggctcacc
+     3301 ttcgggtggg cctttctgcg tttatacgct gtcaggagtt tacggctagc tcagtcctag
+     3361 gtatagtgct agctactatt aaagaggaga aatactagaa tgaaaaacat aaatgccgac
+     3421 gacacataca gaataattaa taaaattaaa gcttgtagaa gcaataatga tattaatcaa
+     3481 tgcttatctg atatgactaa aatggtacat tgtgaatatt atttactcgc gatcatttat
+     3541 cctcattcta tggttaaatc tgatatttca atcctagata attaccctaa aaaatggagg
+     3601 caatattatg atgacgctaa tttaataaaa tatgatccta tagtagatta ttctaactcc
+     3661 aatcattcac caattaattg gaatatattt gaaaacaatg ctgtaaataa aaaatctcca
+     3721 aatgtaatta aagaagcgaa aacatcaggt cttatcactg ggtttagttt ccctattcat
+     3781 acggctaaca atggcttcgg aatgcttagt tttgcacatt cagaaaaaga caactatata
+     3841 gatagtttat ttttacatgc gtgtatgaac ataccattaa ttgttccttc tctagttgat
+     3901 aattatcgaa aaataaatat agcaaataat aaatcaaaca acgatttaac caaaagagaa
+     3961 aaagaatgtt tagcgtgggc atgcgaagga aaaagctctt gggatatttc aaaaatatta
+     4021 ggttgcagtg agcgtactgt cactttccat ttaaccaatg cgcaaatgaa actcaataca
+     4081 acaaaccgct gccaaagtat ttctaaagca attttaacag gagcaattga ttgcccatac
+     4141 tttaaaaatt aataagcttc caggcatcaa ataaaacgaa aggctcagtc gaaagactgg
+     4201 gcctttcgtt ttatctgttg tttgtcggtg aacgctctct actagagtca cactggctca
+     4261 ccttcgggtg ggcctttctg cgtttatacg cttgagaccc tgcaggcatg caagcttgcg
+     4321 gccgcgtcgt gactgggaaa accctggcga ctagtcttgg actcctgttg atagatccag
+     4381 taatgacctc agaactccat ctggatttgt tcagaacgct cggttgccgc cgggcgtttt
+     4441 ttattggtga gaatccaggg gtccccaata attacgattt acgtatttaa atgaaccttg
+     4501 accgaacgca gcggtggtaa cggcgcagtg gcggttttca tggcttgtta tgactgtttt
+     4561 tttggggtac agtctatgcc tcgggcatcc aagcagcaag cgcgttacgc cgtgggtcga
+     4621 tgtttgatgt tatggagcag caacgatgtt acgcagcagg gcagtcgccc taaaacaaag
+     4681 ttaaacatca tgagggaagc ggtgatcgcc gaagtatcga ctcaactatc agaggtagtt
+     4741 ggcgtcatcg agcgccatct cgaaccgacg ttgctggccg tacatttgta cggctccgca
+     4801 gtggatggcg gcctgaagcc acacagtgat attgatttgc tggttacggt gaccgtaagg
+     4861 cttgatgaaa caacgcggcg agctttgatc aacgaccttt tggaaacttc ggcttcccct
+     4921 ggagagagcg agattctccg cgctgtagaa gtcaccattg ttgtgcacga cgacatcatt
+     4981 ccgtggcgtt atccagctaa gcgcgaactg ca
+//

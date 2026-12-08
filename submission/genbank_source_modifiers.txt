@@ -1,0 +1,15 @@
+Sequence_ID	Organism	Clone	Lab_host
+pASSO11	expression vector pASSO11	pASSO11	Escherichia coli 10G
+pASSO12	expression vector pASSO12	pASSO12	Escherichia coli 10G
+pASSO13	expression vector pASSO13	pASSO13	Escherichia coli 10G
+pASSO14	expression vector pASSO14	pASSO14	Escherichia coli 10G
+pASSO15	expression vector pASSO15	pASSO15	Escherichia coli 10G
+pASSO1L1	expression vector pASSO1L1	pASSO1L1	Escherichia coli 10G
+pASSO1L2	expression vector pASSO1L2	pASSO1L2	Escherichia coli 10G
+pASSO1L3	expression vector pASSO1L3	pASSO1L3	Escherichia coli 10G
+pASSO1L4	expression vector pASSO1L4	pASSO1L4	Escherichia coli 10G
+pASSO1L5	expression vector pASSO1L5	pASSO1L5	Escherichia coli 10G
+pNBCRho1_R3R3gfp	expression vector pNBCRho1_R3R3gfp	pNBCRho1_R3R3gfp	Escherichia coli 10G
+pNBCRho1_R3R4gfp	expression vector pNBCRho1_R3R4gfp	pNBCRho1_R3R4gfp	Escherichia coli 10G
+pNBCRho1_R4R3gfp	expression vector pNBCRho1_R4R3gfp	pNBCRho1_R4R3gfp	Escherichia coli 10G
+pNBCRho1_R4R4gfp	expression vector pNBCRho1_R4R4gfp	pNBCRho1_R4R4gfp	Escherichia coli 10G
