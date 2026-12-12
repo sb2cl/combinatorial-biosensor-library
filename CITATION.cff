@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: Please cite this dataset using its version-specific Zenodo DOI when available. Cite the companion
+  study separately for the experimental results and models.
+type: dataset
+title: FdeR and LuxR–pLux biosensor plasmid library for naringenin and AHL sensing
+version: 1.0.0
+authors:
+- given-names: Andrés
+  family-names: Arboleda-García
+  orcid: https://orcid.org/0000-0001-9647-9949
+  affiliation: Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica
+    de València, Spain
+- given-names: Yadira
+  family-names: Boada
+  orcid: https://orcid.org/0000-0001-5677-2702
+  affiliation: Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica
+    de València, Spain
+- given-names: Jesús
+  family-names: Picó
+  orcid: https://orcid.org/0000-0003-4144-3521
+  affiliation: Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica
+    de València, Spain
+- given-names: Alejandro
+  family-names: Vignoni
+  orcid: https://orcid.org/0000-0001-9977-7132
+  affiliation: Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica
+    de València, Spain
+abstract: This dataset links 14 plasmid designs to the measured clones in Supplementary Tables S2
+  and S3 of the manuscript “Model-guided tuning of transcriptional biosensor responses reveals trade-offs
+  and limits of part transferability”. The four FdeR variants represent the naringenin experiments.
+  The ten LuxR–pLux variants form five matched pairs for the acyl-homoserine lactone (AHL) comparisons.
+  The archive contains annotated GenBank files, a Synthetic Biology Open Language (SBOL 3) representation,
+  circuit figures, sequence checksums and a clone index. The index connects the identifiers used in
+  the experiments to the plasmid records. Measurements and model analyses are archived separately.
+keywords:
+- synthetic biology
+- transcriptional biosensors
+- plasmid library
+- FdeR
+- naringenin
+- LuxR
+- pLux
+- acyl-homoserine lactone
+- GenBank
+- SBOL 3
+- Escherichia coli
+url: https://github.com/sb2cl/combinatorial-biosensor-library
+repository-code: https://github.com/sb2cl/combinatorial-biosensor-library
+license: CC-BY-4.0
+license-url: https://creativecommons.org/licenses/by/4.0/

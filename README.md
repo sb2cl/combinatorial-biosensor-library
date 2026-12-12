@@ -1,55 +1,117 @@
-# Biosensor plasmid library v8 — release candidate
+# FdeR and LuxR–pLux biosensor plasmid library
 
-14 plasmids: four FdeR (pSEVA341), five LuxR (pSEVA471), five LuxR (modified pGreen). Parental provenance confirmed by the author. All nucleotide strings and circular start coordinates are unchanged from the six original Benchling exports.
+**v1.0.0 · 14 plasmids · 2 transcriptional biosensors · GenBank and SBOL 3**
 
-## Biosensor libraries
+[Clone index](metadata/manuscript_constructs.csv) · [Citation](CITATION.cff) · [License](LICENSE) · [Release notes](RELEASE_NOTES.md)
 
-### FdeR · four variants
+This collection links the dose–response curves in our study to the plasmids measured in each experiment. Four FdeR constructs sense naringenin. Ten LuxR–pLux constructs sense an acyl-homoserine lactone (AHL). Both systems use GFP as the readout.
 
-The two RBS positions in each variant name refer to FdeR and GFP, in that order.
+> **Companion manuscript for *Scientific Reports***  
+> **Model-guided tuning of transcriptional biosensor responses reveals trade-offs and limits of part transferability**  
+> Andrés Arboleda-García and Yadira Boada (equal contributions), Jesús Picó and Alejandro Vignoni  
+> Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica de València, Spain  
+> [Experimental data](https://doi.org/10.5281/zenodo.24950282) · [Analysis code](https://github.com/sb2cl/biosensor-scientific-reports-repro) · [Archived code](https://doi.org/10.5281/zenodo.24942535)
 
-![FdeR library with four regulator and reporter RBS combinations](docs/biosensors/FdeR.svg)
+## From the paper to a plasmid
 
-[PDF](docs/biosensors/FdeR.pdf) · [PNG](docs/biosensors/FdeR.png) · [Editable SVG](docs/biosensors/FdeR.svg)
+A biosensor can reach the midpoint of its response at a useful concentration and still give too little fluorescence to distinguish samples. The study asks how changes in the circuit affect **where the sensor responds**, **how much the signal changes** and **whether these effects carry over to another context**.
 
-### LuxR–pLux · ten variants
+| Question in the manuscript | Where to look | Plasmid records |
+| --- | --- | --- |
+| How do changes at the regulator and reporter positions affect the naringenin response? | Figures 1–3 and 4a–b, Table 1 and Supplementary Table S2 | [Four FdeR variants](#fder) |
+| What changes when the same regulator and reporter units are carried on different plasmid backbones? | Figure 4c–f, Supplementary Figure S1 and Supplementary Table S3 | [Five LuxR–pLux pairs](#luxr-plux) |
 
-Each of the five reporter RBSs occurs in both plasmid backgrounds.
+**Example.** In Table 1, the reference R4R3 appears in experiments 1 and 2. Both measurements correspond to clone `pNBCRho1R4R3gfp.3.07` and the [same plasmid record](genbank/pNBCRho1_R4R3gfp.gb). The two curves come from different plates. Keep the experiment number when matching a curve to the [measurement archive](https://doi.org/10.5281/zenodo.24950282).
 
-![LuxR–pLux library with five reporter RBSs across two backbones](docs/biosensors/pLux.svg)
+The [clone index](metadata/manuscript_constructs.csv) maps all 14 measured clone IDs to plasmid names and file paths. The [sequence inventory](metadata/constructs.csv) gives lengths, annotations and SHA-256 checksums. Join the two tables on `plasmid`.
 
-[PDF](docs/biosensors/pLux.pdf) · [PNG](docs/biosensors/pLux.png) · [Editable SVG](docs/biosensors/pLux.svg)
+## FdeR
 
-Both circular maps show one example per library and are drawn schematically.
+**Naringenin sensing · Supplementary Table S2 and Figure S7**
 
-## Files
-- genbank/: 14 curated GenBank flatfiles.
-- submission/: three ASCII files for the NCBI GenBank Submission Portal, in upload order: multi-FASTA, source modifiers, five-column feature table.
-- sbol/: candidate SBOL3 RDF/XML with 14 sequence-bearing plasmid Components and three cassette-level combinatorial derivations; namespace https://github.com/sb2cl/combinatorial-biosensor-library.
-- metadata/: sequence inventory and checks, feature changes, previous corrections, reference comparisons.
+The two positions in each name identify the ribosome binding sites (RBSs) for **FdeR first** and **GFP second**. R3 denotes B0034 and R4 denotes J61100. All four constructs share a pSEVA341-derived backbone.
 
-## Evidence and outstanding checks
-- pSC101 RepA and origin intervals match the supplied prior constitutive library exactly. pUC and pSa regions also match; pUC annotation strand differs from the earlier record, so the original current strand is retained. The official pSEVA471 flatfile could not be downloaded; its catalogue identity is confirmed, not a full sequence alignment.
-- Sm/Sp protein sequences are identical across the ten LuxR plasmids (263 aa). Functional product name retained; independent reference confirmation of aadA assignment is pending.
-- FdeO/FdeOp is a 267-bp refactored regulatory part with boundaries defined by the submitters on the basis of their experiments and prior work (Wassem et al., 2017; Arboleda-Garcia et al., 2024). The composite region is represented with regulatory_class=other; no separate core promoter/operator boundaries or exact transcription start site are asserted. The exact coordinates follow the original Benchling annotations.
-- Lab_host is Escherichia coli 10G for all constructs (confirmed by the submitter). Vector-specific organism names follow the prior successful submission; the flatfiles retain synthetic construct source metadata. NCBI can normalize taxonomy at submission.
-- The submitter confirmed that the supplied sequences are definitive and that assembled regions were verified by Sanger sequencing before use; the known backbone sequences were used. No whole-plasmid sequencing claim is made. No bases were changed.
-- Formal pySBOL3 validation unavailable (dependency installation unsuccessful); run scripts/validate_sbol.py in a suitable environment. NCBI portal validation remains pending. Do not describe this candidate as accepted or accessioned. Dataset authorship and license must be approved before public release; no creator list or license is assigned in this package.
+![FdeR circuit with variable regulator and reporter RBSs. The circular map shows R3R3.](docs/biosensors/FdeR.svg)
 
-## References
-- SEVA catalogue: https://seva-plasmids.com/canonical-seva-plasmid-list/
-- Previous library: https://doi.org/10.5281/zenodo.18828308 (local supplied GenBank ZIP used for direct comparison).
-- pSEVA341 prior review: https://www.novoprolabs.com/uploads/vector-maps/pSEVA341.gb (see rho1_origin_review.csv).
-- NCBI feature table: https://www.ncbi.nlm.nih.gov/genbank/feature_table/
-- FdeR regulatory context: https://doi.org/10.1093/synbio/ysae001
+[Vector PDF](docs/biosensors/FdeR.pdf) · [PNG](docs/biosensors/FdeR.png) · [Editable SVG](docs/biosensors/FdeR.svg)
 
-- Native FdeR regulatory system: https://doi.org/10.1111/1462-2920.13604
-- Biosensor refactoring: https://doi.org/10.1016/j.ifacol.2024.10.002
+| Variant | Measured clone in Table S2 | Experiment | Annotated plasmid |
+| --- | --- | --- | --- |
+| R4R3 | `pNBCRho1R4R3gfp.3.07` | 1, 2 | [`pNBCRho1_R4R3gfp`](genbank/pNBCRho1_R4R3gfp.gb) |
+| R3R3 | `pNBCRho1R3R3gfp.2` | 1, 3 | [`pNBCRho1_R3R3gfp`](genbank/pNBCRho1_R3R3gfp.gb) |
+| R4R4 | `pNBCRho1R4R4gfp.16` | 2 | [`pNBCRho1_R4R4gfp`](genbank/pNBCRho1_R4R4gfp.gb) |
+| R3R4 | `pNBCRho1R3R4gfp.5` | 3 | [`pNBCRho1_R3R4gfp`](genbank/pNBCRho1_R3R4gfp.gb) |
 
-## Local validation
-Run `python scripts/make_submission.py` to regenerate the submission files from the curated GenBank records, and `python scripts/validate_library.py` to check the sequence hashes, CDS translations, feature table and SBOL RDF sequence concordance. Run `python scripts/validate_sbol.py` for formal pySBOL3 validation. The GitHub Actions workflow runs both validators.
+Experiments 1 and 2 each compare one variant with R4R3 on the same plate. Experiment 3 pairs a fresh culture of R3R3 with R3R4. Its fluorescence measurements provided an independent test of model transfer.
 
-## Confirmed experimental metadata
-E. cloni 10G (Lucigen 60107-1; supplied by Sigma-Aldrich, LUC60107-1 as reported by the author). The full genotype and media compositions are documented in `metadata/experimental_confirmation.json`; manuscript-ready LaTeX is in `metadata/methods_strain_media.tex`. The NCBI `Lab_host` remains `Escherichia coli 10G`. Experimental metadata confirmed by the submitter: M9 Broth (Sigma-Aldrich 63011), 1x (10.5 g/L); casamino acids (Millipore 2240-OP), 2 g/L; chloramphenicol 35 ug/mL for FdeR and spectinomycin 50 ug/mL for LuxR, from 1000x stocks. The strain is intrinsically streptomycin-resistant.
+## LuxR-pLux
 
-Product references: https://www.sigmaaldrich.com/ES/en/product/sial/63011 and https://www.sigmaaldrich.com/ES/es/product/mm/2240op.
+**AHL sensing · Supplementary Table S3 and Figures S1 and S8**
+
+Each row below is one matched pair. The two plasmids in a row share the same LuxR and GFP expression units. Changing the backbone changes the dosage of both units together. The study compares the full response curves because similar midpoints can mask differences at the lower and upper ends of the response.
+
+![LuxR–pLux circuit with five reporter RBSs across two backbones. The circular map shows pASSO1L5.](docs/biosensors/pLux.svg)
+
+[Vector PDF](docs/biosensors/pLux.pdf) · [PNG](docs/biosensors/pLux.png) · [Editable SVG](docs/biosensors/pLux.svg)
+
+| Pair | GFP RBS | Higher copy · modified pGreen | Lower copy · pSEVA471-derived |
+| --- | --- | --- | --- |
+| 1 | B0030 | [`pASSO11`](genbank/pASSO11.gb) | [`pASSO1L1`](genbank/pASSO1L1.gb) |
+| 2 | B0032 | [`pASSO12`](genbank/pASSO12.gb) | [`pASSO1L2`](genbank/pASSO1L2.gb) |
+| 3 | B0034 | [`pASSO13`](genbank/pASSO13.gb) | [`pASSO1L3`](genbank/pASSO1L3.gb) |
+| 4 | J61100 | [`pASSO14`](genbank/pASSO14.gb) | [`pASSO1L4`](genbank/pASSO1L4.gb) |
+| 5 | J61101 | [`pASSO15`](genbank/pASSO15.gb) | [`pASSO1L5`](genbank/pASSO1L5.gb) |
+
+The plate archive appends `.1` to each plasmid name. For example, clone `pASSO1L5.1` corresponds to `pASSO1L5.gb`. Anna Pushkareva generated the LuxR constructs and measurements for her [2023 degree project at UPV](https://www.researchgate.net/publication/377052104_Design_and_implementation_of_digital_twins_of_synthetic_inducible_gene_expression_circuits). The companion manuscript reanalyses those measurements.
+
+## What this archive contains
+
+| Resource | Contents |
+| --- | --- |
+| [GenBank files](genbank/) | One author-annotated circular plasmid record per construct. Use these files for feature coordinates. |
+| [SBOL 3 document](sbol/biosensor_library.candidate.sbol3.xml) | A single RDF/XML file with 14 sequence-bearing components and three combinatorial derivations, one for each plasmid family. |
+| [Metadata](metadata/) | Construct inventory, annotation history, backbone comparisons and experimental provenance. |
+| [Circuit figures](docs/biosensors/) | The schematics used in the Supplementary Information. Each circular map illustrates one example and is drawn without a length scale. |
+| [NCBI submission files](submission/) | The submitted sequence, source and feature files, retained for provenance. |
+| [Validation workflow](.github/workflows/validate-library.yml) | Checks of the sequence records and SBOL document. [View workflow runs](https://github.com/sb2cl/combinatorial-biosensor-library/actions/workflows/validate-library.yml). |
+
+### GenBank release status
+
+NCBI has assigned accession numbers to all 14 records. At the time this archive was prepared, the records were on hold at GenBank, with release scheduled for **1 February 2028** or earlier publication of the sequences or accession numbers, whichever comes first.
+
+The sequence files in this repository are already public. The hold applies to the NCBI records. Once the records are public, a subsequent release will link each plasmid to its GenBank accession and record URL. The plasmid names provide the link between releases.
+
+<details>
+<summary><strong>Sequence evidence and annotation scope</strong></summary>
+
+The authors verified the assembled regions by Sanger sequencing before use and used known sequences for the backbones. The records preserve the nucleotide strings and circular start positions of the original exports. The verification did not cover every base of every backbone.
+
+- **FdeR regulatory region.** FdeOp in the schematic corresponds to the refactored PfdeO region in the manuscript. The authors defined the boundaries of this 267 bp composite region from their experiments and [prior refactoring work](https://doi.org/10.1016/j.ifacol.2024.10.002). The annotation does not assign separate operator and core promoter boundaries or an exact transcription start site. See [annotation provenance](metadata/fdeo_provenance.csv) and the [native regulatory system](https://doi.org/10.1111/1462-2920.13604).
+- **Backbone assignments.** The [comparison table](metadata/backbone_comparison.csv) documents the regions compared with the earlier library. The pSEVA471 assignment is based on parental provenance. A complete alignment against an official reference was unavailable. The original pUC strand annotation was retained.
+- **Marker annotation.** The [annotation history](metadata/spmr_correction.csv) records the LuxR marker review. The functional description was retained because the specific gene assignment lacked independent confirmation.
+- **Experimental context.** The host was *Escherichia coli* 10G. The [experimental metadata](metadata/experimental_confirmation.json) document strain and culture information.
+- **Validation history.** The [quality-control report](metadata/qc_report.txt) and status fields in the inventory describe earlier curation stages. The filename of the SBOL document also retains its original `candidate` label. See the workflow runs for checks associated with a specific commit.
+
+</details>
+
+## Related datasets and software
+
+| To find | Archived resource |
+| --- | --- |
+| Experimental measurements, calibration and numerical data | [Biosensor data v1.0.0](https://doi.org/10.5281/zenodo.24950282) |
+| Model fitting, simulations and figure reproduction | [Scientific Reports reproducibility package v1.0.0](https://doi.org/10.5281/zenodo.24942535) |
+| Interactive analysis of dose–response features | [BioSensor Feature Studio v1.0.0](https://doi.org/10.5281/zenodo.23461067) |
+| Independent Python implementation | [BioSensor Python Pipeline v0.2.0](https://doi.org/10.5281/zenodo.24952823) |
+| Constitutive reporter library used to estimate part strengths | [Promoter–RBS library v1.0.2](https://doi.org/10.5281/zenodo.18828308) |
+
+## How to cite
+
+Arboleda-García, A., Boada, Y., Picó, J. & Vignoni, A. **FdeR and LuxR–pLux biosensor plasmid library for naringenin and AHL sensing** (version 1.0.0) [Data set]. [SB2CL release v1.0.0](https://github.com/sb2cl/combinatorial-biosensor-library/releases/tag/v1.0.0).
+
+For reuse of the plasmid records or SBOL designs, cite the **specific Zenodo version of this library** using the citation supplied on its deposit page. The DOIs in the table above identify separate research outputs. For the experimental comparisons and model interpretation, also cite the companion study named at the top of this page.
+
+## License
+
+The original dataset, documentation and figures are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The scripts and validation workflow use the MIT License. Third-party materials retain their own terms. See [LICENSE](LICENSE) for scope and attribution.
+
+[GitHub releases](https://github.com/sb2cl/combinatorial-biosensor-library/releases) · [Report a record discrepancy](https://github.com/sb2cl/combinatorial-biosensor-library/issues) · [Contact Alejandro Vignoni](mailto:vignoni@isa.upv.es)

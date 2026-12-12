@@ -1,0 +1,15 @@
+system,supplementary_table,schematic,variant_or_pair,measured_clone,plasmid,genbank_file
+FdeR,S2,S7,R4R3,pNBCRho1R4R3gfp.3.07,pNBCRho1_R4R3gfp,genbank/pNBCRho1_R4R3gfp.gb
+FdeR,S2,S7,R3R3,pNBCRho1R3R3gfp.2,pNBCRho1_R3R3gfp,genbank/pNBCRho1_R3R3gfp.gb
+FdeR,S2,S7,R4R4,pNBCRho1R4R4gfp.16,pNBCRho1_R4R4gfp,genbank/pNBCRho1_R4R4gfp.gb
+FdeR,S2,S7,R3R4,pNBCRho1R3R4gfp.5,pNBCRho1_R3R4gfp,genbank/pNBCRho1_R3R4gfp.gb
+LuxR,S3,S8,1,pASSO11.1,pASSO11,genbank/pASSO11.gb
+LuxR,S3,S8,1,pASSO1L1.1,pASSO1L1,genbank/pASSO1L1.gb
+LuxR,S3,S8,2,pASSO12.1,pASSO12,genbank/pASSO12.gb
+LuxR,S3,S8,2,pASSO1L2.1,pASSO1L2,genbank/pASSO1L2.gb
+LuxR,S3,S8,3,pASSO13.1,pASSO13,genbank/pASSO13.gb
+LuxR,S3,S8,3,pASSO1L3.1,pASSO1L3,genbank/pASSO1L3.gb
+LuxR,S3,S8,4,pASSO14.1,pASSO14,genbank/pASSO14.gb
+LuxR,S3,S8,4,pASSO1L4.1,pASSO1L4,genbank/pASSO1L4.gb
+LuxR,S3,S8,5,pASSO15.1,pASSO15,genbank/pASSO15.gb
+LuxR,S3,S8,5,pASSO1L5.1,pASSO1L5,genbank/pASSO1L5.gb

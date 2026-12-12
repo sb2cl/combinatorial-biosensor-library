@@ -1,0 +1,77 @@
+{
+  "title": "FdeR and LuxR–pLux biosensor plasmid library for naringenin and AHL sensing",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Arboleda-García, Andrés",
+      "affiliation": "Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica de València, Spain",
+      "orcid": "0000-0001-9647-9949"
+    },
+    {
+      "name": "Boada, Yadira",
+      "affiliation": "Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica de València, Spain",
+      "orcid": "0000-0001-5677-2702"
+    },
+    {
+      "name": "Picó, Jesús",
+      "affiliation": "Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica de València, Spain",
+      "orcid": "0000-0003-4144-3521"
+    },
+    {
+      "name": "Vignoni, Alejandro",
+      "affiliation": "Synthetic Biology and Biosystems Control Lab (SB2CL), Institut ai2, Universitat Politècnica de València, Spain",
+      "orcid": "0000-0001-9977-7132"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Pushkareva, Anna",
+      "type": "Researcher"
+    }
+  ],
+  "description": "<p>This dataset links 14 plasmid designs to the measured clones in Supplementary Tables S2 and S3 of the manuscript “Model-guided tuning of transcriptional biosensor responses reveals trade-offs and limits of part transferability”. The four FdeR variants represent the naringenin experiments. The ten LuxR–pLux variants form five matched pairs for the acyl-homoserine lactone (AHL) comparisons. The archive contains annotated GenBank files, a Synthetic Biology Open Language (SBOL 3) representation, circuit figures, sequence checksums and a clone index. The index connects the identifiers used in the experiments to the plasmid records. Measurements and model analyses are archived separately.</p><p>Companion dataset for the Scientific Reports manuscript by Andrés Arboleda-García, Yadira Boada, Jesús Picó and Alejandro Vignoni. Anna Pushkareva generated the LuxR constructs and measurements as part of her 2023 degree project at Universitat Politècnica de València.</p><p>See <a href=\"https://doi.org/10.5281/zenodo.24950282\">experimental data</a> and <a href=\"https://doi.org/10.5281/zenodo.24942535\">reproducibility code</a> for the corresponding measurements and analysis. The <a href=\"https://github.com/sb2cl/combinatorial-biosensor-library\">GitHub repository</a> contains the current documentation.</p><p>The author-supplied sequence files are public. NCBI assigned accession numbers to all 14 records. Public record links will be added in a later version after release by GenBank. Original dataset content is licensed under CC BY 4.0. The accompanying scripts and workflow are MIT licensed. See LICENSE for scope.</p>",
+  "keywords": [
+    "synthetic biology",
+    "transcriptional biosensors",
+    "plasmid library",
+    "FdeR",
+    "naringenin",
+    "LuxR",
+    "pLux",
+    "acyl-homoserine lactone",
+    "GenBank",
+    "SBOL 3",
+    "Escherichia coli"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24950282",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24942535",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23461067",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24952823",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.18828308",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}
