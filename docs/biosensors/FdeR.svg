@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="886" viewBox="0 0 1600 886"><rect width="100%" height="100%" fill="white"/>
+<text transform="translate(40 56) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="46" font-weight="700" text-anchor="start" fill="#102337">FdeR biosensor library</text>
+<text transform="translate(42 95) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#44586b">4 variants   /   pNBCRho1   /   Two variable RBSs</text>
+<text transform="translate(1555 57) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="32" font-weight="700" text-anchor="end" fill="#1564a0">SBOL Visual</text>
+<text transform="translate(1555 94) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#44586b">Functional schematic</text>
+<rect x="82" y="187" width="706" height="215" rx="24" fill="#e5f2fd"/>
+<text transform="translate(435 220) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102337">FdeR expression cassette</text>
+<text transform="translate(435 246) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#102337">Constitutive</text>
+<rect x="812" y="187" width="706" height="215" rx="24" fill="#e1f8ed"/>
+<text transform="translate(1165 220) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102337">GFP reporter cassette</text>
+<text transform="translate(1165 246) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#102337">FdeR-responsive</text>
+<path d="M53 324H1547" stroke="#102337" stroke-width="5" fill="none" transform="" stroke-linejoin="round"/>
+<path d="M-17 4V-43H17V-54L37 -36L17 -18V-29H-5V4Z" stroke="#076341" stroke-width="3" fill="#4dd991" transform="translate(165 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(165 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">J23106</text>
+<text transform="translate(165 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">BBa_J23106</text>
+<path d="M-31 0A31 31 0 0 1 31 0Z" stroke="#533779" stroke-width="3" fill="#cab5eb" transform="translate(333 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(333 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">RBS</text>
+<text transform="translate(333 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">R3 / R4</text>
+<path d="M-76 6V-32H54L76 -13L54 6Z" stroke="#125998" stroke-width="3" fill="#70bcff" transform="translate(522 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(522 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">fdeR</text>
+<text transform="translate(522 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">fdeR</text>
+<path d="M-4 0V-38H-25V-46H25V-38H4V0Z" stroke="#b63938" stroke-width="3" fill="#ffaaa2" transform="translate(700 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(700 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">Terminator</text>
+<text transform="translate(700 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">rnpB T1</text>
+<path d="M-17 4V-43H17V-54L37 -36L17 -18V-29H-5V4Z" stroke="#076341" stroke-width="3" fill="#4dd991" transform="translate(897 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(897 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">FdeOp</text>
+<text transform="translate(897 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">Refactored</text>
+<path d="M-31 0A31 31 0 0 1 31 0Z" stroke="#533779" stroke-width="3" fill="#cab5eb" transform="translate(1065 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(1065 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">RBS</text>
+<text transform="translate(1065 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">R3 / R4</text>
+<path d="M-76 6V-32H54L76 -13L54 6Z" stroke="#125998" stroke-width="3" fill="#70bcff" transform="translate(1254 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(1254 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">GFPmut3b</text>
+<text transform="translate(1254 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">BBa_E0040</text>
+<path d="M-4 0V-38H-25V-46H25V-38H4V0Z" stroke="#b63938" stroke-width="3" fill="#ffaaa2" transform="translate(1432 324) scale(1)" stroke-linejoin="round"/>
+<text transform="translate(1432 356) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">Terminator</text>
+<text transform="translate(1432 382) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">rnpB T1</text>
+<path d="M606 282V147Q606 137 616 137H875Q885 137 885 147V258" stroke="#682e9b" stroke-width="4" fill="none" transform="" stroke-linejoin="round"/>
+<path d="M874 250H896L885 267Z" stroke="#682e9b" stroke-width="1" fill="#682e9b" transform="" stroke-linejoin="round"/>
+<rect x="617" y="112" width="236" height="50" rx="12" fill="#f1e6ff"/>
+<text transform="translate(735 145) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#682e9b">FdeR + naringenin</text>
+<path d="M54.610817658400464 522.2615073201897A169 169 0 0 1 241.24672021863609 425.1050059973448L230.56141647754959 480.07612827041396A113 113 0 0 0 105.76936328638611 545.0387593324346Z" stroke="#102337" stroke-width="2" fill="#c8e5fc" transform="" stroke-linejoin="round"/>
+<text transform="translate(143.89344553386024 470.9314725218707) rotate(-27.5)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#102337">FdeR cassette</text>
+<path d="M241.24672021863609 425.1050059973448A169 169 0 0 1 378.0 591.0L322.0 591.0A113 113 0 0 0 230.56141647754959 480.07612827041396Z" stroke="#102337" stroke-width="2" fill="#b7f1cf" transform="" stroke-linejoin="round"/>
+<text transform="translate(317.7990662576685 506.31297094083527) rotate(50.5)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#102337">GFP cassette</text>
+<path d="M378.0 591.0A169 169 0 0 1 277.73849267981024 745.3891823415995L254.96124066756542 694.2306367136139A113 113 0 0 0 322.0 591.0Z" stroke="#102337" stroke-width="2" fill="#ffe99b" transform="" stroke-linejoin="round"/>
+<text transform="translate(327.2525500803048 672.7941039371188) rotate(-57.0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#102337">oriV</text>
+<path d="M277.73849267981024 745.3891823415995A169 169 0 0 1 156.7761279506339 751.7285512538809L174.08107963563094 698.4693863413523A113 113 0 0 0 254.96124066756542 694.2306367136139Z" stroke="#102337" stroke-width="2" fill="#ffcea0" transform="" stroke-linejoin="round"/>
+<text transform="translate(216.3793698302551 736.806764400395) rotate(-3.0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#102337">oriT</text>
+<path d="M156.7761279506339 751.7285512538809A169 169 0 0 1 54.610817658400464 522.2615073201898L105.7693632863861 545.0387593324346A113 113 0 0 0 174.08107963563094 698.4693863413523Z" stroke="#102337" stroke-width="2" fill="#f9c5de" transform="" stroke-linejoin="round"/>
+<text transform="translate(80.19009047239328 653.3498666736879) rotate(66.0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#102337">Cmᴿ</text>
+<text transform="translate(209 555) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102337">pNBCRho1</text>
+<text transform="translate(209 584) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">R3R3gfp</text>
+<text transform="translate(209 616) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#102337">5,590 bp</text>
+<text transform="translate(209 646) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">pSEVA341</text>
+<text transform="translate(209 790) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#44586b">Example map · not to scale</text>
+<text transform="translate(410 445) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102337">Circuit parts</text>
+<rect x="410" y="460" width="793" height="34" rx="0" fill="#102337"/>
+<text transform="translate(425 484) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="white">#</text>
+<text transform="translate(476 484) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="white">Part</text>
+<text transform="translate(664 484) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="white">Role</text>
+<text transform="translate(964 484) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="white">Identifier / variant</text>
+<rect x="410" y="494" width="793" height="34" rx="0" fill="#f8fafc"/>
+<text transform="translate(425 518) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">1</text>
+<text transform="translate(476 518) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">J23106</text>
+<text transform="translate(664 518) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Constitutive promoter</text>
+<text transform="translate(964 518) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">BBa_J23106</text>
+<rect x="410" y="528" width="793" height="34" rx="0" fill="#edf3f7"/>
+<text transform="translate(425 552) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">2</text>
+<text transform="translate(476 552) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">RBS</text>
+<text transform="translate(664 552) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Regulator RBS</text>
+<text transform="translate(964 552) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">R3 / R4</text>
+<rect x="410" y="562" width="793" height="34" rx="0" fill="#f8fafc"/>
+<text transform="translate(425 586) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">3</text>
+<text transform="translate(476 586) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">fdeR</text>
+<text transform="translate(664 586) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Regulator CDS</text>
+<text transform="translate(964 586) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">fdeR</text>
+<rect x="410" y="596" width="793" height="34" rx="0" fill="#edf3f7"/>
+<text transform="translate(425 620) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">4</text>
+<text transform="translate(476 620) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Terminator</text>
+<text transform="translate(664 620) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Terminator</text>
+<text transform="translate(964 620) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">rnpB T1</text>
+<rect x="410" y="630" width="793" height="34" rx="0" fill="#f8fafc"/>
+<text transform="translate(425 654) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">5</text>
+<text transform="translate(476 654) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">FdeOp</text>
+<text transform="translate(664 654) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">FdeR-responsive promoter</text>
+<text transform="translate(964 654) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Refactored, 267 bp</text>
+<rect x="410" y="664" width="793" height="34" rx="0" fill="#edf3f7"/>
+<text transform="translate(425 688) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">6</text>
+<text transform="translate(476 688) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">RBS</text>
+<text transform="translate(664 688) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Reporter RBS</text>
+<text transform="translate(964 688) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">R3 / R4</text>
+<rect x="410" y="698" width="793" height="34" rx="0" fill="#f8fafc"/>
+<text transform="translate(425 722) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">7</text>
+<text transform="translate(476 722) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">GFPmut3b</text>
+<text transform="translate(664 722) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Reporter CDS</text>
+<text transform="translate(964 722) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">BBa_E0040</text>
+<rect x="410" y="732" width="793" height="34" rx="0" fill="#edf3f7"/>
+<text transform="translate(425 756) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">8</text>
+<text transform="translate(476 756) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Terminator</text>
+<text transform="translate(664 756) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">Terminator</text>
+<text transform="translate(964 756) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#102337">rnpB T1</text>
+<text transform="translate(410 791) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#44586b">Backbone   ·   pSEVA341-derived   /   pRO1600–ColE1</text>
+<rect x="1227" y="420" width="334" height="376" rx="12" fill="#f3f6fa"/>
+<text transform="translate(1250 456) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#102337">Glyph legend</text>
+<path d="M-17 4V-43H17V-54L37 -36L17 -18V-29H-5V4Z" stroke="#076341" stroke-width="3" fill="#4dd991" transform="translate(1282 514) scale(0.65)" stroke-linejoin="round"/>
+<text transform="translate(1333 507) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Promoter</text>
+<path d="M-31 0A31 31 0 0 1 31 0Z" stroke="#533779" stroke-width="3" fill="#cab5eb" transform="translate(1282 565) scale(0.65)" stroke-linejoin="round"/>
+<text transform="translate(1333 558) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Ribosome binding site</text>
+<path d="M-76 6V-32H54L76 -13L54 6Z" stroke="#125998" stroke-width="3" fill="#70bcff" transform="translate(1282 616) scale(0.48)" stroke-linejoin="round"/>
+<text transform="translate(1333 609) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Coding sequence</text>
+<path d="M-4 0V-38H-25V-46H25V-38H4V0Z" stroke="#b63938" stroke-width="3" fill="#ffaaa2" transform="translate(1282 667) scale(0.65)" stroke-linejoin="round"/>
+<text transform="translate(1333 660) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Terminator</text>
+<path d="M1247 706h70" stroke="#102337" stroke-width="4" fill="none" transform="" stroke-linejoin="round"/>
+<text transform="translate(1333 711) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">DNA backbone</text>
+<path d="M1247 757h70" stroke="#682e9b" stroke-width="4" fill="none" transform="" stroke-linejoin="round"/>
+<path d="M1306 749l15 8 -15 8Z" stroke="#682e9b" stroke-width="1" fill="#682e9b" transform="" stroke-linejoin="round"/>
+<text transform="translate(1333 762) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#102337">Activation</text>
+<rect x="39" y="809" width="1522" height="65" rx="12" fill="#eaf0f6"/>
+<text transform="translate(800 836) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#102337">R3R3   ·   R3R4   ·   R4R3   ·   R4R4       |       First RBS → FdeR       /       Second RBS → GFP</text>
+<text transform="translate(800 862) rotate(0)" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#44586b">R3 = BBa_B0034          /          R4 = BBa_J61100</text>
+</svg>

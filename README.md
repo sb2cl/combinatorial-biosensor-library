@@ -2,6 +2,26 @@
 
 14 plasmids: four FdeR (pSEVA341), five LuxR (pSEVA471), five LuxR (modified pGreen). Parental provenance confirmed by the author. All nucleotide strings and circular start coordinates are unchanged from the six original Benchling exports.
 
+## Biosensor libraries
+
+### FdeR · four variants
+
+The two RBS positions in each variant name refer to FdeR and GFP, in that order.
+
+![FdeR library with four regulator and reporter RBS combinations](docs/biosensors/FdeR.svg)
+
+[PDF](docs/biosensors/FdeR.pdf) · [PNG](docs/biosensors/FdeR.png) · [Editable SVG](docs/biosensors/FdeR.svg)
+
+### LuxR–pLux · ten variants
+
+Each of the five reporter RBSs occurs in both plasmid backgrounds.
+
+![LuxR–pLux library with five reporter RBSs across two backbones](docs/biosensors/pLux.svg)
+
+[PDF](docs/biosensors/pLux.pdf) · [PNG](docs/biosensors/pLux.png) · [Editable SVG](docs/biosensors/pLux.svg)
+
+Both circular maps show one example per library and are drawn schematically.
+
 ## Files
 - genbank/: 14 curated GenBank flatfiles.
 - submission/: three ASCII files for the NCBI GenBank Submission Portal, in upload order: multi-FASTA, source modifiers, five-column feature table.
