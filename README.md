@@ -1,5 +1,7 @@
 # FdeR and LuxR–pLux biosensor plasmid library
 
+[![DOI](https://zenodo.org/badge/github/1489076972.svg)](https://doi.org/10.5281/zenodo.25135952) · [Zenodo archive for v1.0.0](https://doi.org/10.5281/zenodo.25135953)
+
 **v1.0.0 · 14 plasmids · 2 transcriptional biosensors · GenBank and SBOL 3**
 
 [Clone index](metadata/manuscript_constructs.csv) · [Citation](CITATION.cff) · [License](LICENSE) · [Release notes](RELEASE_NOTES.md)
@@ -106,9 +108,11 @@ The authors verified the assembled regions by Sanger sequencing before use and u
 
 ## How to cite
 
-Arboleda-García, A., Boada, Y., Picó, J. & Vignoni, A. **FdeR and LuxR–pLux biosensor plasmid library for naringenin and AHL sensing** (version 1.0.0) [Data set]. [SB2CL release v1.0.0](https://github.com/sb2cl/combinatorial-biosensor-library/releases/tag/v1.0.0).
+For the plasmids used in the companion study, cite the archived version below.
 
-For reuse of the plasmid records or SBOL designs, cite the **specific Zenodo version of this library** using the citation supplied on its deposit page. The DOIs in the table above identify separate research outputs. For the experimental comparisons and model interpretation, also cite the companion study named at the top of this page.
+> Arboleda-García, A., Boada, Y., Picó, J., & Vignoni, A. (2026). *FdeR and LuxR–pLux biosensor plasmid library for naringenin and AHL sensing* (1.0.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25135953](https://doi.org/10.5281/zenodo.25135953)
+
+The [DOI for all versions](https://doi.org/10.5281/zenodo.25135952) points to the latest release. For experimental results or model interpretation, also cite the companion study and the relevant data or software archive listed above.
 
 ## License
 
